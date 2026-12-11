@@ -6,11 +6,6 @@
     <a href="https://chessarenaa.pages.dev">Live Demo (Cloudflare Pages)</a> •
     <a href="https://github.com/kishan-ict/chessarenaa">GitHub Repository</a>
   </p>
-  <p>
-    <a href="https://github.com/kishan-ict/chessarenaa/stargazers">
-      <img src="https://img.shields.io/github/stars/kishan-ict/chessarenaa?style=social" alt="GitHub Stars" />
-    </a>
-  </p>
 </div>
 
 ---
@@ -94,5 +89,3 @@ npx vite build
 ## 👨‍💻 Developers
 
 - **Kishan Patil** ([@kishan-ict](https://github.com/kishan-ict)) — Creator & Maintainer
-
-If you like this project, consider giving it a ⭐ on [GitHub](https://github.com/kishan-ict/chessarenaa)!

@@ -1,0 +1,58 @@
+import { BotProfile } from '../types/chess';
+
+export const BOTS: BotProfile[] = [
+  {
+    id: 'martin',
+    name: 'Martin',
+    elo: 400,
+    avatar: '🤖',
+    bio: 'Friendly beginner bot who loves trading pieces early.',
+    depth: 1,
+    blunderRate: 0.45,
+  },
+  {
+    id: 'elani',
+    name: 'Elani',
+    elo: 700,
+    avatar: '🦊',
+    bio: 'Aggressive club novice who spots basic captures.',
+    depth: 1,
+    blunderRate: 0.25,
+  },
+  {
+    id: 'sven',
+    name: 'Sven',
+    elo: 1100,
+    avatar: '🐻',
+    bio: 'Solid tactical player who punishes hanging pieces.',
+    depth: 2,
+    blunderRate: 0.14,
+  },
+  {
+    id: 'nelson',
+    name: 'Nelson',
+    elo: 1400,
+    avatar: '🦁',
+    bio: 'Loves early queen attacks and sharp tactical skirmishes.',
+    depth: 2,
+    blunderRate: 0.05,
+  },
+  {
+    id: 'isabel',
+    name: 'Isabel',
+    elo: 1750,
+    avatar: '🦉',
+    bio: 'Positional strategist with strong endgame technique.',
+    depth: 3,
+    blunderRate: 0.02,
+  },
+  {
+    id: 'magnus_ai',
+    name: 'Grandmaster AI',
+    elo: 2100,
+    avatar: '👑',
+    bio: 'Relentless calculation and deep tactical vision.',
+    depth: 3,
+    blunderRate: 0,
+  },
+];

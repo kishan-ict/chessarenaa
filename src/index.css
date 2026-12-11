@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #302E2B;
+    color: #FFFFFF;
+    overflow-x: hidden;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1F1E1B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4A4844;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #66635E;
+}
+
+@keyframes pulse-urgent {
+  0%, 100% {
+    background-color: #CA3431;
+    color: #FFFFFF;
+  }
+  50% {
+    background-color: #9E2421;
+    color: #FFFFFF;
+  }
+}
+
+.clock-urgent {
+  animation: pulse-urgent 1s infinite ease-in-out;
+}
